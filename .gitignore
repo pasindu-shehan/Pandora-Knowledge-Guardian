@@ -1,0 +1,19 @@
+# Python
+fastapi-backend/venv/
+fastapi-backend/__pycache__/
+fastapi-backend/.env
+fastapi-backend/uploads/
+fastapi-backend/vector_db/
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
