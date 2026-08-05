@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+
+langchain
+langchain-community
+langchain-ollama
+
+sentence-transformers
+
+pypdf
+python-docx
+
+faiss-cpu
+docx2txt
