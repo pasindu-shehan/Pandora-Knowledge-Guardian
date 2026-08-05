@@ -1,0 +1,254 @@
+/* Main container */
+
+.upload-page {
+
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 50px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #061b2b,
+        #083b4c,
+        #061b2b
+    );
+
+    color: white;
+
+}
+
+
+/* Main heading */
+
+.upload-page h1 {
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+
+    text-align: center;
+
+    color: #7fffd4;
+
+    text-shadow:
+    0 0 15px rgba(127,255,212,0.8);
+
+}
+
+
+
+/* Upload card */
+
+.upload-card {
+
+    width: 500px;
+
+    padding: 40px;
+
+    margin-top: 30px;
+
+    text-align: center;
+
+
+    background:
+    rgba(255,255,255,0.08);
+
+
+    border-radius: 25px;
+
+
+    border: 1px solid rgba(127,255,212,0.4);
+
+
+    backdrop-filter: blur(15px);
+
+
+    box-shadow:
+    0 0 30px rgba(0,255,200,0.15);
+
+}
+
+
+
+/* Document icon */
+
+.upload-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* Title */
+
+.upload-card h2 {
+
+    color: #ffffff;
+
+    font-size: 28px;
+
+}
+
+
+
+/* Description */
+
+.upload-card p {
+
+    color: #b9dede;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* Browse button */
+
+.browse-button {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 14px 30px;
+
+
+    border-radius: 30px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #35e6b0,
+        #4d8cff
+    );
+
+
+    color: #061b2b;
+
+
+    font-weight: bold;
+
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+
+}
+
+
+
+.browse-button:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+    0 0 20px rgba(53,230,176,0.8);
+
+}
+
+
+
+/* Hide default file input */
+
+.browse-button input {
+
+    display:none;
+
+}
+
+
+
+/* Selected file display */
+
+.file-display {
+
+
+    margin-top: 25px;
+
+
+    padding: 12px;
+
+
+    border-radius: 15px;
+
+
+    background:
+
+    rgba(127,255,212,0.15);
+
+
+    color:
+
+    #7fffd4;
+
+
+}
+
+
+
+/* Upload button */
+
+.upload-button {
+
+
+    margin-top: 30px;
+
+
+    padding: 15px 40px;
+
+
+    border:none;
+
+
+    border-radius: 30px;
+
+
+    cursor:pointer;
+
+
+    font-size:16px;
+
+
+    color:white;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #00c6ff,
+        #0072ff
+    );
+
+
+    transition:0.3s;
+
+}
+
+
+
+.upload-button:hover {
+
+
+    transform:scale(1.05);
+
+
+    box-shadow:
+
+    0 0 20px rgba(0,198,255,0.7);
+
+
+}
